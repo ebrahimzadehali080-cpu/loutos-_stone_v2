@@ -1,0 +1,1 @@
+export const toman=(n:number)=>new Intl.NumberFormat('fa-IR').format(n)+' تومان';export const slugify=(s:string)=>s.toLowerCase().replace(/\s+/g,'-');export const discountPrice=(price:number,discount:number)=>Math.round(price*(100-discount)/100);

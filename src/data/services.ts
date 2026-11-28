@@ -1,0 +1,1 @@
+export const services=[{slug:'pool-construction',name:'ساخت استخر',icon:'🏊',description:'طراحی و اجرای استخر با ۲۵ سال تجربه'},{slug:'roof-garden',name:'باغ بام',icon:'🌱',description:'اجرای روف گاردن و فضای سبز'},{slug:'insulation',name:'عایق‌کاری',icon:'🛡',description:'عایق‌بندی پلیمری و اپوکسی'},{slug:'carpentry',name:'نجاری',icon:'🔨',description:'پرگولا، آلاچیق و چوب‌کاری'}];

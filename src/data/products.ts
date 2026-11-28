@@ -1,0 +1,8 @@
+import{Product}from'../types';
+export const products:Product[]=[
+{id:1,slug:'pool-tile-blue-hex',name:'موزاییک آبی شش‌ضلعی',category:'pool-tiles',subcategory:'موزاییک',brand:'لوتوس',price:850000,discountPercent:0,inStock:true,rating:4.8,sku:'PT-BH-001',tags:['استخر','آبی','موزاییک'],specs:{ابعاد:'2.5×2.5 سانتی‌متر',ضخامت:'4mm',جنس:'سرامیک'},image:'/images/product-1.webp',unit:'متر مربع'},
+{id:2,slug:'pool-tile-kesson-black',name:'کیسون مشکی استخری',category:'pool-tiles',subcategory:'کیسون',brand:'لوتوس',price:1200000,discountPercent:10,inStock:true,rating:4.9,sku:'PT-KB-002',tags:['استخر','مشکی','کیسون'],specs:{ابعاد:'30×30 سانتی‌متر',ضخامت:'8mm',جنس:'سرامیک لعابدار'},image:'/images/product-2.webp',unit:'متر مربع'},
+{id:3,slug:'pool-tile-pallet-white',name:'پالت سفید استخری',category:'pool-tiles',subcategory:'پالت',brand:'لوتوس',price:950000,discountPercent:5,inStock:true,rating:4.7,sku:'PT-PW-003',tags:['استخر','سفید','پالت'],specs:{ابعاد:'10×10 سانتی‌متر',ضخامت:'6mm',جنس:'سرامیک'},image:'/images/product-3.webp',unit:'متر مربع'},
+{id:4,slug:'thermo-wood-deck',name:'ترموود دک',category:'wood',subcategory:'ترموود',brand:'لوتوس',price:3200000,discountPercent:0,inStock:true,rating:4.6,sku:'WD-TH-004',tags:['چوب','ترموود','دک'],specs:{ابعاد:'140×20 میلی‌متر',نوع:'پاین ترمو',مقاومت:'ضدآب'},image:'/images/product-4.webp',unit:'متر طول'},
+{id:5,slug:'polymer-insulation',name:'عایق پلیمری رطوبت',category:'insulation',subcategory:'پلیمری',brand:'لوتوس',price:580000,discountPercent:15,inStock:true,rating:4.5,sku:'IN-PL-005',tags:['عایق','پلیمری','رطوبت'],specs:{پوشش:'۱۰ کیلوگرم per m²',رنگ:'خاکستری',استاندارد:'ISIRI 3521'},image:'/images/product-5.webp',unit:'کیلوگرم'}
+];
