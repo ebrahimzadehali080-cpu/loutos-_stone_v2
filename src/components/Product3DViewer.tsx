@@ -1,39 +1,20 @@
+
+
+
 'use client';
 import { useEffect } from 'react';
 
-// تعریف تایپ برای TypeScript
-declare global {
-  namespace JSX {
-    interface IntrinsicElements {
-      'model-viewer': React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement> & {
-        src?: string;
-        alt?: string;
-        'auto-rotate'?: boolean;
-        'camera-controls'?: boolean;
-        'shadow-intensity'?: string;
-        'environment-image'?: string;
-      };
-    }
-  }
-}
-
-interface Product3DViewerProps {
-  modelUrl?: string;
-  imageUrl: string;
-  alt: string;
-}
-
-export default function Product3DViewer({ modelUrl, imageUrl, alt }: Product3DViewerProps) {
+export default function Product3DViewer({ modelUrl, imageUrl, alt }: { modelUrl?: string; imageUrl: string; alt: string }) {
   useEffect(() => {
-    // ایمپورت داینامیک کامپوننت گوگل فقط در سمت کلاینت
+    // @ts-ignore
     import('@google/model-viewer');
   }, []);
 
-  // اگر فایل .glb نداشتیم، از یک مدل تستی استفاده می‌کنیم
   const finalModelUrl = modelUrl || "https://modelviewer.dev/shared-assets/models/Astronaut.glb";
 
   return (
     <div className="w-full h-[400px] bg-gray-100 rounded-2xl overflow-hidden border border-gray-200 relative">
+      {/* @ts-ignore */}
       <model-viewer
         src={finalModelUrl}
         alt={alt}
@@ -48,4 +29,4 @@ export default function Product3DViewer({ modelUrl, imageUrl, alt }: Product3DVi
       </div>
     </div>
   );
-
+}
