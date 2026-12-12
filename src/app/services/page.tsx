@@ -2,9 +2,7 @@ import Link from "next/link";
 import { supabase } from "../../lib/supabase";
 import { ArrowLeft, CheckCircle2 } from "lucide-react";
 import dynamic from "next/dynamic";
-import { poolCeramics } from "../../data/products";
 
-const PoolVisualizer = dynamic(() => import('../../components/three/PoolVisualizer'), { ssr: false });
 
 export const metadata = {
   title: "خدمات تخصصی | لوتوس استون",
@@ -64,7 +62,6 @@ export default async function ServicesPage() {
             <p className="text-cream/60">متریال مورد نظر خود را انتخاب کنید و نتیجه نهایی را در دنیای سه‌بعدی ببینید.</p>
           </div>
           <div className="relative z-10 bg-white/5 p-4 rounded-2xl border border-white/10">
-            <PoolVisualizer tiles={poolCeramics} />
           </div>
         </div>
 
