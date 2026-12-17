@@ -2,11 +2,25 @@
 
 
 'use client';
-import { useEffect } from 'react';
+import { useEffect, type HTMLAttributes } from 'react';
+
+declare module 'react' {
+  namespace JSX {
+    interface IntrinsicElements {
+      'model-viewer': HTMLAttributes<HTMLElement> & {
+        src: string;
+        alt: string;
+        'auto-rotate'?: boolean;
+        'camera-controls'?: boolean;
+        'shadow-intensity'?: string;
+        'environment-image'?: string;
+      };
+    }
+  }
+}
 
 export default function Product3DViewer({ modelUrl, imageUrl, alt }: { modelUrl?: string; imageUrl: string; alt: string }) {
   useEffect(() => {
-    // @ts-ignore
     import('@google/model-viewer');
   }, []);
 
@@ -14,7 +28,6 @@ export default function Product3DViewer({ modelUrl, imageUrl, alt }: { modelUrl?
 
   return (
     <div className="w-full h-[400px] bg-gray-100 rounded-2xl overflow-hidden border border-gray-200 relative">
-      {/* @ts-ignore */}
       <model-viewer
         src={finalModelUrl}
         alt={alt}

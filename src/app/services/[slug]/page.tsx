@@ -3,14 +3,18 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2, PhoneCall } from "lucide-react";
 
-export async function generateMetadata({ params }: { params: { slug: string } }) {
-  const { data: service } = await supabase.from("services").select("title, short_desc").eq("slug", params.slug).single();
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const { slug } = await params;
+  const { data: service } = await supabase.from("services").select("title, short_desc").eq("slug", slug).single();
   if (!service) return { title: "خدمت یافت نشد" };
   return { title: `${service.title} | خدمات لوتوس استون`, description: service.short_desc };
 }
 
-export default async function ServiceDetailPage({ params }: { params: { slug: string } }) {
-  const { data: service, error } = await supabase.from("services").select("*").eq("slug", params.slug).single();
+export default async function ServiceDetailPage({ params }: Props) {
+  const { slug } = await params;
+  const { data: service, error } = await supabase.from("services").select("*").eq("slug", slug).single();
 
   if (error || !service) notFound();
 

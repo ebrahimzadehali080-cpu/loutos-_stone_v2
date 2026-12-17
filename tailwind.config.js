@@ -7,7 +7,9 @@ module.exports = {
   ],
   theme: {
     extend: {
-      fontFamily: { sans: ['var(--font-vazir)', 'sans-serif'] },
+      fontFamily: {
+        sans: ['var(--font-vazir)', 'sans-serif'],
+      },
       colors: {
         charcoal: '#111214',
         gold: '#C9A227',
@@ -16,5 +18,5 @@ module.exports = {
       },
     },
   },
-  plugins: [],
+  plugins: [require('@tailwindcss/typography')],
 }

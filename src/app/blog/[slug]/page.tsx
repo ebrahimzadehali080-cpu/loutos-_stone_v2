@@ -3,14 +3,18 @@ import { supabase } from "../../../lib/supabase";
 import { notFound } from "next/navigation";
 import { ArrowRight, Calendar, User } from "lucide-react";
 
-export async function generateMetadata({ params }: { params: { slug: string } }) {
-  const { data: post } = await supabase.from("posts").select("title, excerpt").eq("slug", params.slug).single();
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const { slug } = await params;
+  const { data: post } = await supabase.from("posts").select("title, excerpt").eq("slug", slug).single();
   if (!post) return { title: "مقاله یافت نشد" };
   return { title: `${post.title} | مجله لوتوس استون`, description: post.excerpt };
 }
 
-export default async function BlogPostPage({ params }: { params: { slug: string } }) {
-  const { data: post, error } = await supabase.from("posts").select("*").eq("slug", params.slug).single();
+export default async function BlogPostPage({ params }: Props) {
+  const { slug } = await params;
+  const { data: post, error } = await supabase.from("posts").select("*").eq("slug", slug).single();
   if (error || !post) notFound();
 
   return (
