@@ -9,25 +9,30 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@react-three/drei": "^9.105.6",
-    "@react-three/fiber": "^8.16.8",
+    "@google/model-viewer": "4.4.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@supabase/supabase-js": "2.120.1",
+    "@tailwindcss/typography": "^0.5.20",
     "autoprefixer": "^10.4.19",
-    "framer-motion": "^11.2.10",
-    "next": "14.2.5",
+    "framer-motion": "^12.23.0",
+    "lucide-react": "0.577.0",
+    "next": "15.5.29",
+    "papaparse": "5.7.2",
     "postcss": "^8",
-    "react": "^18",
-    "react-compare-image": "^3.1.0",
-    "react-dom": "^18",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "tailwindcss": "^3.4.4",
-    "three": "^0.165.0"
+    "three": "0.183.2"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "@types/three": "^0.165.0",
+    "@types/node": "^22",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.183.0",
     "eslint": "^8",
-    "eslint-config-next": "14.2.5",
+    "eslint-config-next": "15.5.29",
     "typescript": "^5"
   }
 }
